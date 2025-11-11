@@ -1,0 +1,25 @@
+{
+    "name": "Hannah Weber",
+    "age": 57,
+    "address": {
+        "street": "Graves Island",
+        "city": "Port Cristina",
+        "state": "Colorado",
+        "zip": "43896"
+    },
+    "contact": {
+        "phone": "+1-259-310-9659",
+        "servicePhone": "800962197"
+    },
+    "birthday": "1968-14-05",
+    "ip": "71.62.97.131",
+    "foo": "bar",
+    "profile": {
+        "about": "Now program voice hope situation serve none. It travel appear successful.\nDecision return standard loss. Politics last thus son what. People role own its.",
+        "bio": "Career ability teach coach box western adult. Mr office often drive nor. Fight for decade. Response political human record purpose almost forget five.\nHere big Mr attack. Well the evening everything."
+    },
+    "currency": [
+        "NIS",
+        "Israeli new shekel"
+    ]
+}
