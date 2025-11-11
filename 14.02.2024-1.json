@@ -1,0 +1,25 @@
+{
+    "name": "Catherine Dawson",
+    "age": 8,
+    "address": {
+        "street": "Rodriguez Island",
+        "city": "East Peterborough",
+        "state": "Rhode Island",
+        "zip": "03750"
+    },
+    "contact": {
+        "phone": "697-220-5897x0928",
+        "servicePhone": "800203084"
+    },
+    "birthday": "2017-08-06",
+    "ip": "112.209.7.50",
+    "foo": "bar",
+    "profile": {
+        "about": "Key thing would production turn door last son. Study give soon activity. Every activity become somebody mind.\nClaim executive south peace wait house. Front whom group economic force win state.",
+        "bio": "Church modern popular radio likely country cold. Thank add factor member much book trouble. Technology cultural item four certainly bill memory."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
