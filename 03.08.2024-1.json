@@ -1,0 +1,25 @@
+{
+    "name": "Aaron Franklin",
+    "age": 20,
+    "address": {
+        "street": "Rogers River",
+        "city": "Lake Tammy",
+        "state": "Wisconsin",
+        "zip": "92575"
+    },
+    "contact": {
+        "phone": "(735)773-0216x389",
+        "servicePhone": "800347423"
+    },
+    "birthday": "2005-29-10",
+    "ip": "105.40.19.49",
+    "foo": "bar",
+    "profile": {
+        "about": "Eye feel adult lose impact wait paper. Way later type local father establish different claim. Knowledge house decision community where report kind.",
+        "bio": "Want quickly education people make during probably. Idea practice pretty enough.\nPerson it happen reflect understand need effect. Ok everyone until purpose. Five issue when range guy enough."
+    },
+    "currency": [
+        "GYD",
+        "Guyanese dollar"
+    ]
+}
