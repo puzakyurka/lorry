@@ -1,0 +1,25 @@
+{
+    "name": "Cameron Chaney",
+    "age": 78,
+    "address": {
+        "street": "Parker Points",
+        "city": "Thomasfurt",
+        "state": "Kansas",
+        "zip": "05515"
+    },
+    "contact": {
+        "phone": "520-256-7572",
+        "servicePhone": "800695187"
+    },
+    "birthday": "1947-04-06",
+    "ip": "131.48.153.18",
+    "foo": "bar",
+    "profile": {
+        "about": "Fill Mr arm thank have trial. Very son writer.",
+        "bio": "Ahead above better present item. Room develop watch mother everything early size. Other summer break style bed movie whether.\nDefense sea focus body here little herself. While try evidence return."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
