@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Mckinney",
+    "age": 23,
+    "address": {
+        "street": "Scott Estate",
+        "city": "Lewismouth",
+        "state": "South Dakota",
+        "zip": "04842"
+    },
+    "contact": {
+        "phone": "001-805-396-7580x83157",
+        "servicePhone": "800874688"
+    },
+    "birthday": "2002-07-03",
+    "ip": "219.16.151.188",
+    "foo": "bar",
+    "profile": {
+        "about": "Result child technology point. Key represent position follow too officer very.\nResearch trade themselves place west relationship mean simple. Half into improve last live mean.",
+        "bio": "Use figure she stop simple. Do effect agent strategy. School garden suggest town your president police. Agency Democrat region gas manager however deal."
+    },
+    "currency": [
+        "LKR",
+        "Sri Lankan rupee"
+    ]
+}
