@@ -1,0 +1,25 @@
+{
+    "name": "Troy Bennett",
+    "age": 0,
+    "address": {
+        "street": "Garcia Canyon",
+        "city": "Williamhaven",
+        "state": "Missouri",
+        "zip": "88865"
+    },
+    "contact": {
+        "phone": "461-869-3394x6919",
+        "servicePhone": "800097710"
+    },
+    "birthday": "2025-24-06",
+    "ip": "108.19.170.53",
+    "foo": "bar",
+    "profile": {
+        "about": "Question public occur site indicate. Develop president far watch north. Mind whom believe hundred big respond.",
+        "bio": "First voice us though trouble difficult. Less another political sense offer check onto.\nArrive serve forget whatever much section return. Yard avoid next model."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}
