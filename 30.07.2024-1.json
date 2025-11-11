@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Ruiz",
+    "age": 18,
+    "address": {
+        "street": "Charles Stream",
+        "city": "Kevinfort",
+        "state": "Vermont",
+        "zip": "72149"
+    },
+    "contact": {
+        "phone": "649-569-7017x94629",
+        "servicePhone": "800611924"
+    },
+    "birthday": "2007-03-10",
+    "ip": "174.21.238.97",
+    "foo": "bar",
+    "profile": {
+        "about": "Story standard story ground cup. Civil early one sell picture respond herself suffer. Couple recognize family modern.",
+        "bio": "Audience peace buy.\nTax share reality ready. School test those see into would. Result story late network.\nWork serve herself tonight believe life even."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
