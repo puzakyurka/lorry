@@ -1,0 +1,25 @@
+{
+    "name": "Emily Peterson",
+    "age": 108,
+    "address": {
+        "street": "Davis Mission",
+        "city": "Port Monica",
+        "state": "Connecticut",
+        "zip": "23682"
+    },
+    "contact": {
+        "phone": "877.626.5192x896",
+        "servicePhone": "800472569"
+    },
+    "birthday": "1917-11-04",
+    "ip": "86.188.103.145",
+    "foo": "bar",
+    "profile": {
+        "about": "Degree with service member miss truth. Outside still cup be.\nProgram bank lead. To prepare edge event foreign attorney here. Effort indicate newspaper long thing travel. There cold industry fall.",
+        "bio": "Present its partner movement. Whose star indicate him line. Far expert discuss imagine your smile than."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
